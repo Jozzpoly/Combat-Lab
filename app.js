@@ -20,6 +20,8 @@ const tuning={speed:180,size:20,probe:"#88c7ff",board:"#12161b"};
 const keys=new Set();
 let last=performance.now();
 
+if(parent!==window)document.documentElement.classList.add("framed"); // w ramce wszystko mieści się naraz (style.css)
+
 // Jaskinia: w jej oknie te cztery wartości są suwakami, krokami i linkiem. Poza nim strona niczego stamtąd nie wczytuje.
 if(parent!==window)import("https://jaskinia.jozzpoly.workers.dev/jaskinia/jk.js").then(()=>jk.podepnij(()=>tuning,{
   nazwa:"Combat Lab",
