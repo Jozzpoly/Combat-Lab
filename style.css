@@ -69,3 +69,11 @@ footer strong { color: #e7ebf0; margin-right: 8px; }
   header, footer { align-items: flex-start; flex-direction: column; }
   .viewport, canvas { min-height: 520px; }
 }
+/* W oknie Jaskini widać całość bez przewijania: plansza bierze to, co zostawiają nagłówek i stopka. */
+.framed .shell {
+  height: 100vh;
+  margin: 0 auto;
+  padding: 16px 0;
+  grid-template-rows: auto minmax(200px, 1fr) auto;
+}
+.framed .viewport, .framed canvas { height: 100%; min-height: 0; }
